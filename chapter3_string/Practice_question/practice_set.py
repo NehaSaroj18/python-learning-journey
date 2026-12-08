@@ -23,7 +23,6 @@ print(f"Good afternoon , {name}")
 letter = '''  Dear <|Name|>, 
 You are selected! <|Date|> ''' 
 print(letter.replace("<|Name|>", "neha").replace("<|Date|>","24 August"))
-
 # 3. Write a program to detect double space in a string. 
 
 

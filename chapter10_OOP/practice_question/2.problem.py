@@ -16,3 +16,4 @@ a = calc(4)
 a.square()
 a.cube()
 a.sqrt()
+ 

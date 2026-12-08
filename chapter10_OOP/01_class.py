@@ -1,4 +1,4 @@
-# syntax
+#syntax
 class Employee:
     language = "py"
     salary = 120000
@@ -11,4 +11,4 @@ kanha = Employee()
 print(kanha. language , kanha.salary)
 
 
-# Here name is object attribute and language , salary are class attribute
+#Here name is object attribute and language , salary are class attribute

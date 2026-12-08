@@ -22,3 +22,4 @@ print(harry.name ,harry.language , harry.salary)
 Radhe = Employee("Kanha","c",900000)
 print(Radhe.name , Radhe.language, Radhe.salary )
 
+ 
