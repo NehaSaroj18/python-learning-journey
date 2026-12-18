@@ -1,4 +1,4 @@
-# . Create a class (2-D vector) and use it to create another class #representing a 3-D vector.
+# . Create a class (2-D vector) and use it to #create another class #representing a 3-D vector.
 class TwoDVector:
     def __init__(self , i ,j):
         self.i = i
