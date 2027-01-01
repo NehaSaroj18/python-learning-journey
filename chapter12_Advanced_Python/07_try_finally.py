@@ -7,3 +7,4 @@ except Exception as e:
 
 finally:
     print("Hey I am inside of finally ")
+    #Finally, the finally block always executes, whether an exception occurs or not. 
